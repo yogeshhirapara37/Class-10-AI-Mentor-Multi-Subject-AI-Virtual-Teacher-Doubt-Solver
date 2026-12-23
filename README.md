@@ -1,0 +1,2 @@
+# Class-10-AI-Mentor-Multi-Subject-AI-Virtual-Teacher-Doubt-Solver
+Class 10 AI Mentor: Multi-subject virtual teacher &amp; doubt solver (Maths, Science, SST, Gujarati, English, Hindi, Computer) built with Python, Streamlit, google-genai, SQLite &amp; custom CSS. Features syllabus-aligned answers, multi-session chat history, one-click Explain Simply &amp; 5-MCQ quizzes, plus a clean 3-color UI with contrast fixes.
